@@ -210,3 +210,6 @@ po sadece akademik ve yarışma simülasyonları için tasarlanmıştır.
   <i>"Spektruma hükmeden, geleceğe hükmeder."</i>
 </p>
 
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
